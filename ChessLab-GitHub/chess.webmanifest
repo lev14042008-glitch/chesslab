@@ -1,0 +1,16 @@
+{
+  "name": "ChessLab — Анализ партий",
+  "short_name": "ChessLab",
+  "description": "Шахматная доска и локальный анализ Stockfish",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#131518",
+  "theme_color": "#191c1f",
+  "icons": [
+    {"src":"./chess/icon-192.png","type":"image/png","sizes":"192x192"},
+    {"src":"./chess/icon-512.png","type":"image/png","sizes":"512x512"},
+    {"src":"./chess/maskable.png","type":"image/png","sizes":"512x512","purpose":"maskable"}
+  ]
+}
